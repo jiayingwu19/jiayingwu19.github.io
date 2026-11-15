@@ -4,9 +4,7 @@ layout: homepage
 
 ## Welcome to Jiaying's Homepage!
 
-I am a Postdoctoral Research Fellow at [National University of Singapore (NUS)](https://nus.edu.sg/), working with Prof. [Min-Yen Kan](https://www.comp.nus.edu.sg/~kanmy/) as a member of the [NUS Web IR / NLP Group (WING)](https://wing.comp.nus.edu.sg/) and the [NUS Centre for Trusted Internet and Community (CTIC)](https://ctic.nus.edu.sg/). 
-
-I received my Ph.D. in Computer Science from NUS in 2024, where I was advised by Prof. [Bryan Hooi](https://bhooi.github.io/). 
+I conduct postdoctoral research at the [MIT Media Lab](https://www.media.mit.edu/), working with Prof. [Paul Liang](https://pliang279.github.io/) in the [Multisensory Intelligence](https://mit-mi.github.io/) group. Previously, I was a Research Fellow at [National University of Singapore (NUS)](https://nus.edu.sg/), working with Prof. [Min-Yen Kan](https://www.comp.nus.edu.sg/~kanmy/). I received my Ph.D. in Computer Science from NUS in 2024, advised by Prof. [Bryan Hooi](https://bhooi.github.io/). 
 
 ## Research Interests
 
@@ -14,10 +12,10 @@ My research develops **socially intelligent AI agents** that can reason about la
 
 I pursue three connected research directions:
 - **Understand: What latent state matters?** Modeling latent human, epistemic, and social states that support reliable decision-making, including intent, interpretation, and uncertainty. (e.g., [DeceptionDecoded](https://openreview.net/pdf?id=02NbD16OnA), [What’s Left Unsaid?](https://aclanthology.org/2026.acl-long.293.pdf), and [ConfTuner](https://openreview.net/pdf?id=VZQ04Ojhu5))
-- **Act: What intervention is appropriate?** Building agents that support human decisions and complex knowledge workflows through grounded reasoning and iterative assistance. (e.g., [CrowdNotes+](https://aclanthology.org/2026.acl-long.233.pdf), [XtraGPT](https://aclanthology.org/2026.acl-long.47.pdf), and [MLR-Agent](https://proceedings.neurips.cc/paper_files/paper/2025/file/ab8dd000d6f87f40061a73f8bca7fae4-Paper-Datasets_and_Benchmarks_Track.pdf))
-- **Evolve: How do states change through interaction?** Studying how interaction, memory, and changing environments shape future behavior and agent adaptation. (e.g., [EvoNote](https://arxiv.org/pdf/2606.02215), [EvoArena](https://arxiv.org/pdf/2606.13681), and [DelibTrace](https://arxiv.org/pdf/2606.03032))
+- **Act: What intervention is appropriate?** Designing agents that choose context-sensitive interventions to support reliable decisions and collaborative workflows. (e.g., [CrowdNotes+](https://aclanthology.org/2026.acl-long.233.pdf), [XtraGPT](https://aclanthology.org/2026.acl-long.47.pdf), and [MLR-Agent](https://proceedings.neurips.cc/paper_files/paper/2025/file/ab8dd000d6f87f40061a73f8bca7fae4-Paper-Datasets_and_Benchmarks_Track.pdf))
+- **Evolve: How do states change through interaction?** Studying how interactions reshape beliefs, memory, behavior, and social environments, and how agents adapt to these changes. (e.g., [DelibTrace](https://arxiv.org/pdf/2606.03032), [EvoArena](https://arxiv.org/pdf/2606.13681), and [EvoNote](https://arxiv.org/pdf/2606.02215))
 
-Long term, I aim to build a foundation for **long-horizon social intelligence**, where agents can model evolving humans, anticipate the effects of their interventions, and learn safely over extended interaction.
+Long term, I aim to establish foundations for **long-horizon social intelligence**: agents that understand evolving social environments, anticipate how their actions shape future interactions, and adapt safely to the changes they help create.
 
 I am always open to discussing collaborations on the above topics. Feel free to get in touch by email! :)
 
@@ -28,6 +26,8 @@ I am always open to discussing collaborations on the above topics. Feel free to 
 <div style="max-height:215px; overflow-y:auto; padding-right:12px; margin-bottom:24px;">
 
 <ul>
+  <li><strong>[Nov. 2026]</strong> Joined the <a href="https://www.media.mit.edu/">MIT Media Lab</a>.</li>
+  <li><strong>[Oct. 2026]</strong> Invited to serve as Area Chair for <a href="https://icml.cc/Conferences/2027">ICML 2027</a>.</li>
   <li><strong>[Sep. 2026]</strong> One paper accepted to <a href="https://neurips.cc/">NeurIPS 2026</a>.</li>
   <li><strong>[Sep. 2026]</strong> Invited to serve as Area Chair for <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>.</li>
   <li><strong>[Aug. 2026]</strong> One paper accepted to <a href="https://www.sciencedirect.com/journal/information-fusion">Information Fusion</a>.</li>
@@ -61,6 +61,9 @@ I am always open to discussing collaborations on the above topics. Feel free to 
 {% include_relative _includes/services.md %}
 
 
-## Beyond Research
-I completed a B.Eng. in Computer Science and a Double Degree (B.A.) in English at [Beijing Foreign Studies University](https://en.bfsu.edu.cn/) (2016–2020). Those years nurtured a deep appreciation for language, not only as structure but also as a medium through which ideas, values, and perspectives are shaped. During this time, I became a [CATTI-certified](https://www.catticenter.com/wzjs/452) English–Chinese translator (Level 2) and interpreter (Level 3), and contributed to the translation of four books and one book series published in China. These experiences continue to influence how I think about communication, meaning, and the design of socially intelligent systems.
+## Between Code and Meaning
+At [Beijing Foreign Studies University](https://en.bfsu.edu.cn/), I spent my undergraduate years (2016–2020) moving between code and language, earning a B.Eng. in Computer Science as my primary degree and a double degree (B.A.) in English. Along the way, I became a [CATTI-certified](https://www.catticenter.com/wzjs/452) English–Chinese translator and interpreter, and contributed to the Chinese translations of four books and one book series.
+
+Translation taught me that **getting every word right is not always the same as getting the meaning right**. What people say, what they intend, and what others understand can be three very different things. Today, I strive to build AI that understands meaning in context and recognizes how its own actions shape interactions and social dynamics over time.
+
 

@@ -6,7 +6,7 @@
   <p>
     Please see my <a href="https://scholar.google.com/citations?user=mrfO62wAAAAJ">Google Scholar</a> for a full, up-to-date list.
     <br>
-    <em>( <sup>*</sup> Equal Contribution, <sup>^</sup> Mentorship) </em>
+    <em>( <sup>*</sup> Equal Contribution, <sup>^</sup> Research Mentees) </em>
   </p>
 
 {% for link in site.data.publications.main %}

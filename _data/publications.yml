@@ -1,5 +1,12 @@
 main:
 
+  - title: "When Platforms Pay Users to Correct Misinformation: Revenue Incentives and Governance Capacity in Weibo Annotations"
+    authors: Chichen Lin<sup>^</sup><sup>*</sup>, Huaijin Xie<sup>*</sup>, Wenhan Xie, Weijian Fan, Xiao Han, Yijie Jin, Xiaojie Hao, <b><u>Jiaying Wu</u></b>
+    conference_short: arXiv
+    conference: <strong>arXiv preprint 2026</strong>
+    pdf: https://arxiv.org/pdf/2610.18668
+    image: ./assets/img/2026_arxiv_weiboanno.jpg
+
   - title: "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments"
     authors: Jundong Xu<sup>*</sup>, Qingchuan Li<sup>*</sup>, <b><u>Jiaying Wu</u></b>, Yihuai Lan, Shuyue Stella Li, Huichi Zhou, Bowen Jiang, Lei Wang, Jun Wang, Anh Tuan Luu, Caiming Xiong, Hae Won Park, Bryan Hooi, Zhiyuan Hu
     conference_short: arXiv
@@ -30,7 +37,7 @@ main:
     conference_short: EMNLP Findings
     conference: <strong>EMNLP 2026 Findings</strong>
     pdf: https://arxiv.org/pdf/2606.02215
-    image: ./assets/img/2026_arxiv_evonote.jpg
+    image: ./assets/img/2026_emnlp_evonote.jpg
 
   - title: "Efficient Inference for Large Reasoning Models: A Survey"
     authors: Yue Liu<sup>*</sup>, <b><u>Jiaying Wu<sup>*</sup></u></b>, Yufei He<sup>*</sup>, Ruihan Gong<sup>*</sup>, Jun Xia, Liang Li, Hongcheng Gao, Hongyu Chen, Baolong Bi, Jiaheng Zhang, Zhiqi Huang, Bryan Hooi, Stan Z. Li, Keqin Li
@@ -64,13 +71,6 @@ main:
     pdf: https://arxiv.org/pdf/2505.11336
     code: https://github.com/Xtra-Computing/XtraGPT
     image: ./assets/img/2026_acl_xtragpt.jpg
-
-  - title: "Quantitative Computational Validation of Nanoscale Interactions between Drug Molecules and Diabetic Wound-Related Proteins for Drug Discovery"
-    authors: Ziyang Zhang, Yanxia Qin, ..., <b><u>Jiaying Wu</u></b>, Chen-Hua Yeow, Min-Yen Kan, Giorgia Pastorin 
-    conference_short: ACS Nano Medicine
-    conference: <strong>ACS Nano Medicine 2026</strong>
-    pdf: https://pubs.acs.org/doi/abs/10.1021/acsnanomed.5c00180
-    image: ./assets/img/2026_acs_nanomed.jpg
 
   - title: "Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models"
     authors: <b><u>Jiaying Wu</u></b>, Fanxiao Li, Zihang Fu, Min-Yen Kan, Bryan Hooi

@@ -1,8 +1,8 @@
 # Basic Information 
 title: Jiaying Wu
-position: Research Fellow
-affiliation: National University of Singapore
-email: '<a href="mailto:jiayingwu@u.nus.edu">jiayingwu@u.nus.edu</a>  <a href="mailto:jiayingw@nus.edu.sg">jiayingw@nus.edu.sg</a>'
+position: Postdoctoral Researcher
+affiliation: MIT
+email: '<a href="mailto:jiayingw@mit.edu">jiayingw@mit.edu</a>'
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -13,10 +13,10 @@ canonical: https://minimal-light-theme.yliu.me/
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?hl=en&user=mrfO62wAAAAJ
-# cv_link: assets/files/curriculum_vitae.pdf
 github_link: https://github.com/jiayingwu19
 linkedin: https://www.linkedin.com/in/jiayingwu19/
 twitter: https://x.com/jiayingwu19
+cv_link: assets/files/cv-public-nov26.pdf
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
