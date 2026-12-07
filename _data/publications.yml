@@ -1,39 +1,38 @@
 main:
 
-  - title: "When Platforms Pay Users to Correct Misinformation: Revenue Incentives and Governance Capacity in Weibo Annotations"
-    authors: Chichen Lin<sup>^</sup><sup>*</sup>, Huaijin Xie<sup>*</sup>, Wenhan Xie, Weijian Fan, Xiao Han, Yijie Jin, Xiaojie Hao, <b><u>Jiaying Wu</u></b>
-    conference_short: arXiv
+  - title: "No Note Is an Island: Probing LLMs' Understanding of Crowdsourced Fact-Checking Environments"
+    authors: Weijian Fan<sup>*</sup>, Chichen Lin<sup>^*</sup>, Xiao Han, <b><u>Jiaying Wu<sup>†</sup></u></b>
+    conference_short: Preprint
     conference: <strong>arXiv preprint 2026</strong>
-    pdf: https://arxiv.org/pdf/2610.18668
-    image: ./assets/img/2026_arxiv_weiboanno.jpg
+    pdf: https://arxiv.org/pdf/2611.01935
+    image: ./assets/img/2026_arxiv_notehabitat.jpg
 
-  - title: "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments"
-    authors: Jundong Xu<sup>*</sup>, Qingchuan Li<sup>*</sup>, <b><u>Jiaying Wu</u></b>, Yihuai Lan, Shuyue Stella Li, Huichi Zhou, Bowen Jiang, Lei Wang, Jun Wang, Anh Tuan Luu, Caiming Xiong, Hae Won Park, Bryan Hooi, Zhiyuan Hu
-    conference_short: arXiv
+  - title: "Right Answers, Wrong States: Hidden Information Failures in Multi-Agent Collaboration"
+    authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Minnan Luo<sup>†</sup>, Zihan Ma, Fanxiao Li, Nancy F Chen, Min-Yen Kan
+    conference_short: Preprint
     conference: <strong>arXiv preprint 2026</strong>
-    pdf: https://arxiv.org/pdf/2606.13681
-    code: https://github.com/Aiden0526/EvoArena
-    image: ./assets/img/2026_arxiv_evoarena.jpg
+    pdf: https://arxiv.org/pdf/2610.01244
+    code: https://github.com/whr000001/OffQuery
+    image: ./assets/img/2026_arxiv_offquery.jpg
 
   - title: "The Deliberative Illusion: Diagnosing Factual Attrition and Stance Homogenization in Multi-Agent LLM Deliberation"
-    authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu</u></b>, Minnan Luo, Fanxiao Li, Ningnan Wang, Nancy F. Chen, Min-Yen Kan
-    conference_short: arXiv
+    authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Minnan Luo<sup>†</sup>, Fanxiao Li, Ningnan Wang, Nancy F. Chen, Min-Yen Kan
+    conference_short: Preprint
     conference: <strong>arXiv preprint 2026</strong>
     pdf: https://arxiv.org/pdf/2606.03032
     code: https://github.com/whr000001/DelibTrace
     image: ./assets/img/2026_arxiv_delibtrace.jpg
 
   - title: "FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems"
-    authors: Fanxiao Li<sup>^</sup>, <b><u>Jiaying Wu</u></b>, Tingchao Fu, Natasha Jaques, Wei Zhou, Min-Yen Kan
+    authors: Fanxiao Li<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Tingchao Fu, Natasha Jaques, Wei Zhou<sup>†</sup>, Min-Yen Kan
     conference_short: NeurIPS
     conference: <strong>NeurIPS 2026</strong>
     pdf: https://arxiv.org/pdf/2605.11514
     code: https://github.com/fanxiao15/FlowSteer
     image: ./assets/img/2026_neurips_flowsteer.jpg
 
-
   - title: "Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes"
-    authors: Zihang Fu<sup>^</sup>, Fanxiao Li, Jianyang Gu, Haonan Wang, Preslav Nakov, Bryan Hooi, Min-Yen Kan, <b><u>Jiaying Wu</u></b>
+    authors: Zihang Fu<sup>^</sup>, Fanxiao Li, Jianyang Gu, Haonan Wang, Preslav Nakov, Bryan Hooi, Min-Yen Kan, <b><u>Jiaying Wu<sup>†</sup></u></b>
     conference_short: EMNLP Findings
     conference: <strong>EMNLP 2026 Findings</strong>
     pdf: https://arxiv.org/pdf/2606.02215
@@ -43,7 +42,7 @@ main:
     authors: Yue Liu<sup>*</sup>, <b><u>Jiaying Wu<sup>*</sup></u></b>, Yufei He<sup>*</sup>, Ruihan Gong<sup>*</sup>, Jun Xia, Liang Li, Hongcheng Gao, Hongyu Chen, Baolong Bi, Jiaheng Zhang, Zhiqi Huang, Bryan Hooi, Stan Z. Li, Keqin Li
     conference_short: IEEE T-PAMI
     conference: <strong>IEEE T-PAMI 2026</strong>
-    pdf: https://arxiv.org/pdf/2503.23077
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11555030
     page: https://github.com/yueliu1999/Awesome-Efficient-Inference-for-LRMs
     image: ./assets/img/2026_tpami_survey.jpg
 
@@ -79,14 +78,6 @@ main:
     pdf: https://openreview.net/pdf?id=02NbD16OnA
     code: https://github.com/jiayingwu19/DeceptionDecoded
     image: ./assets/img/2026_iclr_deceptiondecoded.jpg
-
-  - title: "Truth over Tricks: Measuring and Mitigating Shortcut Learning in Misinformation Detection"
-    authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu</u></b>, Minnan Luo, Zhi Zeng, Zhixiong Su
-    conference_short: NeurIPS
-    conference:	<strong>NeurIPS 2025</strong>
-    pdf: https://openreview.net/pdf?id=ngxGNQE1M2
-    code: https://github.com/whr000001/TruthOverTricks
-    image: ./assets/img/2025_neurips_truthovertricks.jpg
   
   - title: "ConfTuner: Training Large Language Models to Express Their Confidence Verbally"
     authors: Yibo Li, Miao Xiong, <b><u>Jiaying Wu</u></b>, Bryan Hooi
@@ -120,17 +111,6 @@ main:
     pdf: https://dl.acm.org/doi/pdf/10.1145/3637528.3671977
     code: https://github.com/jiayingwu19/SheepDog
     image: ./assets/img/2024_kdd_sheepdog.jpg
-
-
-  - title: "Proximity-Informed Calibration for Deep Neural Networks"
-    authors: Miao Xiong, Ailin Deng, Pang Wei Koh, <b><u>Jiaying Wu</u></b>, Shen Li, Jianqing Xu, Bryan Hooi
-    conference_short: NeurIPS
-    conference: <strong>NeurIPS 2023</strong>
-    pdf: https://proceedings.neurips.cc/paper_files/paper/2023/file/d826f5aadb26db488b8686097ceea2d1-Paper-Conference.pdf 
-    code: https://github.com/MiaoXiong2320/ProximityBias-Calibration
-    notes: Spotlight
-    image: ./assets/img/2023_neurips_procal.jpg
-
 
   - title: "Prompt-and-Align: Prompt-Based Social Alignment for Few-Shot Fake News Detection"
     authors: <b><u>Jiaying Wu</u></b>, Shen Li, Ailin Deng, Miao Xiong, Bryan Hooi

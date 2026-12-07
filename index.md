@@ -8,14 +8,14 @@ I conduct postdoctoral research at the [MIT Media Lab](https://www.media.mit.edu
 
 ## Research Interests
 
-My research develops **socially intelligent AI agents** that can reason about latent human and social states, uncertain information, and the consequences of interaction over time. This agenda builds on my work on **trustworthy information ecosystems**, where I studied how hidden intent, social context, and uncertain evidence affect reliable decision-making.
+My research focuses on **socially intelligent AI**, with a particular interest in how context and interaction shape reasoning, learning, and behavior. This agenda builds on my earlier work on **trustworthy information ecosystems**, where I studied how hidden intent, social context, and uncertain evidence affect reliable understanding and decision-making.
 
 I pursue three connected research directions:
-- **Understand: What latent state matters?** Modeling latent human, epistemic, and social states that support reliable decision-making, including intent, interpretation, and uncertainty. (e.g., [DeceptionDecoded](https://openreview.net/pdf?id=02NbD16OnA), [What’s Left Unsaid?](https://aclanthology.org/2026.acl-long.293.pdf), and [ConfTuner](https://openreview.net/pdf?id=VZQ04Ojhu5))
-- **Act: What intervention is appropriate?** Designing agents that choose context-sensitive interventions to support reliable decisions and collaborative workflows. (e.g., [CrowdNotes+](https://aclanthology.org/2026.acl-long.233.pdf), [XtraGPT](https://aclanthology.org/2026.acl-long.47.pdf), and [MLR-Agent](https://proceedings.neurips.cc/paper_files/paper/2025/file/ab8dd000d6f87f40061a73f8bca7fae4-Paper-Datasets_and_Benchmarks_Track.pdf))
-- **Evolve: How do states change through interaction?** Studying how interactions reshape beliefs, memory, behavior, and social environments, and how agents adapt to these changes. (e.g., [DelibTrace](https://arxiv.org/pdf/2606.03032), [EvoArena](https://arxiv.org/pdf/2606.13681), and [EvoNote](https://arxiv.org/pdf/2606.02215))
+- **Understand: Modeling latent states under uncertainty.** Developing methods for latent intent inference, contextual understanding from incomplete observations, and uncertainty calibration. (e.g., [DeceptionDecoded](https://openreview.net/pdf?id=02NbD16OnA), [What's Left Unsaid?](https://aclanthology.org/2026.acl-long.293.pdf), and [ConfTuner](https://openreview.net/pdf?id=VZQ04Ojhu5))
+- **Interact: Uncovering the dynamics of agent interaction.** Studying how interaction structures and information exchange shape agents' knowledge, reasoning, and collective outcomes. (e.g., [DelibTrace](https://arxiv.org/pdf/2606.03032), [FlowSteer](https://openreview.net/pdf?id=nJmiz6WjNX), and [OffQuery](https://arxiv.org/pdf/2610.01244))
+- **Collaborate: Expanding our capacity to create and verify knowledge.** Developing and evaluating AI systems for reliable knowledge verification, human–AI collaboration, and scientific discovery. (e.g., [CrowdNotes+](https://aclanthology.org/2026.acl-long.233.pdf), [XtraGPT](https://aclanthology.org/2026.acl-long.47.pdf), and [MLR-Bench](https://proceedings.neurips.cc/paper_files/paper/2025/file/ab8dd000d6f87f40061a73f8bca7fae4-Paper-Datasets_and_Benchmarks_Track.pdf))
 
-Long term, I aim to establish foundations for **long-horizon social intelligence**: agents that understand evolving social environments, anticipate how their actions shape future interactions, and adapt safely to the changes they help create.
+My broader goal is to develop AI that  **expands individual and collective capacities for reasoning and discovery**.
 
 I am always open to discussing collaborations on the above topics. Feel free to get in touch by email! :)
 
@@ -64,6 +64,5 @@ I am always open to discussing collaborations on the above topics. Feel free to 
 ## Between Code and Meaning
 At [Beijing Foreign Studies University](https://en.bfsu.edu.cn/), I spent my undergraduate years (2016–2020) moving between code and language, earning a B.Eng. in Computer Science as my primary degree and a double degree (B.A.) in English. Along the way, I became a [CATTI-certified](https://www.catticenter.com/wzjs/452) English–Chinese translator and interpreter, and contributed to the Chinese translations of four books and one book series.
 
-Translation taught me that **getting every word right is not always the same as getting the meaning right**. What people say, what they intend, and what others understand can be three very different things. Today, I strive to build AI that understands meaning in context and recognizes how its own actions shape interactions and social dynamics over time.
-
+Translation taught me that **getting every word right is not always the same as getting the meaning right**. What people say, what they intend, and what others understand can be three very different things. This continues to shape my research on how intelligence understands and responds to the world around it. Ultimately, I hope to build AI that deepens our understanding of one another and expands what we can reason about, create, and discover together.
 
