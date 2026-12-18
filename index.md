@@ -8,16 +8,16 @@ I conduct postdoctoral research at the [MIT Media Lab](https://www.media.mit.edu
 
 ## Research Interests
 
-My research focuses on **socially intelligent AI**, with a particular interest in how context and interaction shape reasoning, learning, and behavior. This agenda builds on my earlier work on **trustworthy information ecosystems**, where I studied how hidden intent, social context, and uncertain evidence affect reliable understanding and decision-making.
+My research focuses on **socially intelligent AI**, with a particular interest in how context and interaction shape reasoning, learning, and behavior. This agenda builds on my earlier work on trustworthy information ecosystems, where I studied how hidden intent, social context, and uncertain evidence affect reliable understanding and decision-making.
 
 I pursue three connected research directions:
-- **Understand: Modeling latent states under uncertainty.** Developing methods for latent intent inference, contextual understanding from incomplete observations, and uncertainty calibration. (e.g., [DeceptionDecoded](https://openreview.net/pdf?id=02NbD16OnA), [What's Left Unsaid?](https://aclanthology.org/2026.acl-long.293.pdf), and [ConfTuner](https://openreview.net/pdf?id=VZQ04Ojhu5))
-- **Interact: Uncovering the dynamics of agent interaction.** Studying how interaction structures and information exchange shape agents' knowledge, reasoning, and collective outcomes. (e.g., [DelibTrace](https://arxiv.org/pdf/2606.03032), [FlowSteer](https://openreview.net/pdf?id=nJmiz6WjNX), and [OffQuery](https://arxiv.org/pdf/2610.01244))
-- **Collaborate: Expanding our capacity to create and verify knowledge.** Developing and evaluating AI systems for reliable knowledge verification, human–AI collaboration, and scientific discovery. (e.g., [CrowdNotes+](https://aclanthology.org/2026.acl-long.233.pdf), [XtraGPT](https://aclanthology.org/2026.acl-long.47.pdf), and [MLR-Bench](https://proceedings.neurips.cc/paper_files/paper/2025/file/ab8dd000d6f87f40061a73f8bca7fae4-Paper-Datasets_and_Benchmarks_Track.pdf))
+- **Understand: Modeling latent states under uncertainty.** How AI can infer intentions, beliefs, and contextual meaning from incomplete observations and calibrate its confidence.
+- **Interact: Uncovering the dynamics of social influence.** How interaction structures and information exchange shape what humans and AI agents know, believe, and decide together.
+- **Collaborate: Expanding individual and collective capabilities.** How we can design AI systems that augment human judgment, support learning, and improve how individuals and teams work.
 
-My broader goal is to develop AI that  **expands individual and collective capacities for reasoning and discovery**.
+I envision a future where AI expands our individual and collective capacity to reason, learn, and discover.
 
-I am always open to discussing collaborations on the above topics. Feel free to get in touch by email! :)
+Interested in collaborating? Feel free to reach out by email! :)
 
 
 <div style="height: 5px;"></div>
@@ -26,6 +26,7 @@ I am always open to discussing collaborations on the above topics. Feel free to 
 <div style="max-height:215px; overflow-y:auto; padding-right:12px; margin-bottom:24px;">
 
 <ul>
+  <li><strong>[Dec. 2026]</strong> Two papers accepted to <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>.</li>
   <li><strong>[Nov. 2026]</strong> Joined the <a href="https://www.media.mit.edu/">MIT Media Lab</a>.</li>
   <li><strong>[Oct. 2026]</strong> Invited to serve as Area Chair for <a href="https://icml.cc/Conferences/2027">ICML 2027</a>.</li>
   <li><strong>[Sep. 2026]</strong> One paper accepted to <a href="https://neurips.cc/">NeurIPS 2026</a>.</li>

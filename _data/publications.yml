@@ -1,139 +1,127 @@
-main:
+areas:
+  - name: Understand
+    description: Beyond what is said
+    papers:
+      - title: "Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models"
+        question: "How do we know what a creator wanted us to believe?"
+        contribution: "By specifying a simulated creator’s goal before generating a post, we made it possible to test whether AI could recover that intent independently of readers’ interpretations."
+        authors: <b><u>Jiaying Wu</u></b>, Fanxiao Li, Zihang Fu, Min-Yen Kan, Bryan Hooi
+        conference_short: ICLR
+        conference: <strong>ICLR 2026</strong>
+        pdf: https://openreview.net/pdf?id=02NbD16OnA
+        code: https://github.com/jiayingwu19/DeceptionDecoded
+        image: ./assets/img/2026_iclr_deceptiondecoded.jpg
 
-  - title: "No Note Is an Island: Probing LLMs' Understanding of Crowdsourced Fact-Checking Environments"
-    authors: Weijian Fan<sup>*</sup>, Chichen Lin<sup>^*</sup>, Xiao Han, <b><u>Jiaying Wu<sup>†</sup></u></b>
-    conference_short: Preprint
-    conference: <strong>arXiv preprint 2026</strong>
-    pdf: https://arxiv.org/pdf/2611.01935
-    image: ./assets/img/2026_arxiv_notehabitat.jpg
+      - title: "What's Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews"
+        question: "How does a headline mislead without saying anything false?"
+        contribution: "A true headline can invite an inference the full story doesn’t support. OMGuard identifies which missing context creates that gap and uses it to rewrite the headline."
+        authors: Fanxiao Li<sup>^</sup>, <b><u>Jiaying Wu</u></b>, Tingchao Fu, Dayang Li, Herun Wan, Wei Zhou, Min-Yen Kan
+        conference_short: ACL
+        conference: <strong>ACL 2026</strong>
+        pdf: https://aclanthology.org/2026.acl-long.293.pdf
+        code: https://github.com/fanxiao15/OMGuard
+        image: ./assets/img/2026_acl_omguard.jpg
 
-  - title: "Right Answers, Wrong States: Hidden Information Failures in Multi-Agent Collaboration"
-    authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Minnan Luo<sup>†</sup>, Zihan Ma, Fanxiao Li, Nancy F Chen, Min-Yen Kan
-    conference_short: Preprint
-    conference: <strong>arXiv preprint 2026</strong>
-    pdf: https://arxiv.org/pdf/2610.01244
-    code: https://github.com/whr000001/OffQuery
-    image: ./assets/img/2026_arxiv_offquery.jpg
+      - title: "No Note Is an Island: Probing LLMs' Understanding of Crowdsourced Fact-Checking Environments"
+        question: "What do we miss when we judge a message in isolation?"
+        contribution: "On Weibo, the quality of a correction told us almost nothing about the attention it received. Several language models predicted a much stronger link than we observed."
+        authors: Weijian Fan<sup>*</sup>, Chichen Lin<sup>^*</sup>, Xiao Han, <b><u>Jiaying Wu<sup>†</sup></u></b>
+        conference: <strong>arXiv preprint 2026</strong>
+        pdf: https://arxiv.org/pdf/2611.01935
 
-  - title: "The Deliberative Illusion: Diagnosing Factual Attrition and Stance Homogenization in Multi-Agent LLM Deliberation"
-    authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Minnan Luo<sup>†</sup>, Fanxiao Li, Ningnan Wang, Nancy F. Chen, Min-Yen Kan
-    conference_short: Preprint
-    conference: <strong>arXiv preprint 2026</strong>
-    pdf: https://arxiv.org/pdf/2606.03032
-    code: https://github.com/whr000001/DelibTrace
-    image: ./assets/img/2026_arxiv_delibtrace.jpg
+      - title: "ConfTuner: Training Large Language Models to Express Their Confidence Verbally"
+        question: "How do you teach an AI to express uncertainty using only right and wrong answers?"
+        contribution: "We proved that under our tokenized Brier score, a model minimizes expected loss by reporting the confidence level closest to its actual chance of being right."
+        authors: Yibo Li, Miao Xiong, <b><u>Jiaying Wu</u></b>, Bryan Hooi
+        conference: <strong>NeurIPS 2025</strong>
+        pdf: https://openreview.net/pdf?id=VZQ04Ojhu5
+        code: https://github.com/liushiliushi/ConfTuner
 
-  - title: "FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems"
-    authors: Fanxiao Li<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Tingchao Fu, Natasha Jaques, Wei Zhou<sup>†</sup>, Min-Yen Kan
-    conference_short: NeurIPS
-    conference: <strong>NeurIPS 2026</strong>
-    pdf: https://arxiv.org/pdf/2605.11514
-    code: https://github.com/fanxiao15/FlowSteer
-    image: ./assets/img/2026_neurips_flowsteer.jpg
-
-  - title: "Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes"
-    authors: Zihang Fu<sup>^</sup>, Fanxiao Li, Jianyang Gu, Haonan Wang, Preslav Nakov, Bryan Hooi, Min-Yen Kan, <b><u>Jiaying Wu<sup>†</sup></u></b>
-    conference_short: EMNLP Findings
-    conference: <strong>EMNLP 2026 Findings</strong>
-    pdf: https://arxiv.org/pdf/2606.02215
-    image: ./assets/img/2026_emnlp_evonote.jpg
-
-  - title: "Efficient Inference for Large Reasoning Models: A Survey"
-    authors: Yue Liu<sup>*</sup>, <b><u>Jiaying Wu<sup>*</sup></u></b>, Yufei He<sup>*</sup>, Ruihan Gong<sup>*</sup>, Jun Xia, Liang Li, Hongcheng Gao, Hongyu Chen, Baolong Bi, Jiaheng Zhang, Zhiqi Huang, Bryan Hooi, Stan Z. Li, Keqin Li
-    conference_short: IEEE T-PAMI
-    conference: <strong>IEEE T-PAMI 2026</strong>
-    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11555030
-    page: https://github.com/yueliu1999/Awesome-Efficient-Inference-for-LRMs
-    image: ./assets/img/2026_tpami_survey.jpg
-
-  - title: "Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation"
-    authors: <b><u>Jiaying Wu<sup>*</sup></u></b>, Zihang Fu<sup>*</sup>, Haonan Wang, Fanxiao Li, Jiafeng Guo, Preslav Nakov, Min-Yen Kan
-    conference_short: ACL
-    conference: <strong>ACL 2026</strong>
-    pdf: https://arxiv.org/pdf/2510.11423
-    code: https://github.com/jiayingwu19/CrowdNotesPlus
-    notes: Oral
-    image: ./assets/img/2026_acl_crowdnotes.jpg
-
-  - title: "What's Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews"
-    authors: Fanxiao Li<sup>^</sup>, <b><u>Jiaying Wu</u></b>, Tingchao Fu, Dayang Li, Herun Wan, Wei Zhou, Min-Yen Kan
-    conference_short: ACL
-    conference: <strong>ACL 2026</strong>
-    pdf: https://arxiv.org/pdf/2601.05563
-    code: https://github.com/fanxiao15/OMGuard
-    image: ./assets/img/2026_acl_omguard.jpg
-
-  - title: "XtraGPT: Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration"
-    authors: Nuo Chen, Andre Lin HuiKai, <b><u>Jiaying Wu</u></b>, Junyi Hou, Zining Zhang, Qian Wang, Xidong Wang, Bingsheng He 
-    conference_short: ACL
-    conference: <strong>ACL 2026</strong>
-    pdf: https://arxiv.org/pdf/2505.11336
-    code: https://github.com/Xtra-Computing/XtraGPT
-    image: ./assets/img/2026_acl_xtragpt.jpg
-
-  - title: "Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models"
-    authors: <b><u>Jiaying Wu</u></b>, Fanxiao Li, Zihang Fu, Min-Yen Kan, Bryan Hooi
-    conference_short: ICLR
-    conference: <strong>ICLR 2026</strong>
-    pdf: https://openreview.net/pdf?id=02NbD16OnA
-    code: https://github.com/jiayingwu19/DeceptionDecoded
-    image: ./assets/img/2026_iclr_deceptiondecoded.jpg
-  
-  - title: "ConfTuner: Training Large Language Models to Express Their Confidence Verbally"
-    authors: Yibo Li, Miao Xiong, <b><u>Jiaying Wu</u></b>, Bryan Hooi
-    conference_short: NeurIPS
-    conference:	<strong>NeurIPS 2025</strong>
-    pdf: https://openreview.net/pdf?id=VZQ04Ojhu5
-    code: https://github.com/liushiliushi/ConfTuner
-    image: ./assets/img/2025_neurips_conftuner.jpg
-
-  - title: "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research"
-    authors: Hui Chen, Miao Xiong, Yujie Lu, Wei Han, Ailin Deng, Yufei He, <b><u>Jiaying Wu</u></b>, Yibo Li, Yue Liu, Bryan Hooi
-    conference_short: NeurIPS D&B
-    conference:	<strong>NeurIPS 2025 (Datasets and Benchmarks)</strong>
-    pdf: https://openreview.net/pdf/1beff76c4772feee103f7de8f6fea17cf4accc51.pdf
-    code: https://github.com/chchenhui/mlrbench
-    image: ./assets/img/2025_neurips_mlrbench.jpg
-
-  - title: "IMOL: Incomplete-Modality-Tolerant Learning for Multi-Domain Fake News Video Detection"
-    authors: Zhi Zeng<sup>^</sup>, <b><u>Jiaying Wu</u></b>, Minnan Luo, Herun Wan, Xiangzheng Kong, Zihan Ma, Guang Dai, Qinghua Zheng
-    conference_short: ACL
-    conference:	<strong>ACL 2025</strong>
-    pdf: https://aclanthology.org/2025.acl-long.1494.pdf
-    code: https://github.com/zzeng1998/IMOL_misinformation
-    notes: Oral
-    image: ./assets/img/2025_acl_imol.jpg
-
-  - title: "Fake News in Sheep's Clothing: Robust Fake News Detection Against LLM-Empowered Style Attacks"
-    authors: <b><u>Jiaying Wu</u></b>, Jiafeng Guo, Bryan Hooi 
-    conference_short: KDD
-    conference: <strong>KDD 2024</strong>
-    pdf: https://dl.acm.org/doi/pdf/10.1145/3637528.3671977
-    code: https://github.com/jiayingwu19/SheepDog
-    image: ./assets/img/2024_kdd_sheepdog.jpg
-
-  - title: "Prompt-and-Align: Prompt-Based Social Alignment for Few-Shot Fake News Detection"
-    authors: <b><u>Jiaying Wu</u></b>, Shen Li, Ailin Deng, Miao Xiong, Bryan Hooi
-    conference_short: CIKM
-    conference: <strong>CIKM 2023</strong>
-    pdf: https://dl.acm.org/doi/pdf/10.1145/3583780.3615015
-    code: https://github.com/jiayingwu19/Prompt-and-Align
-    image: ./assets/img/2023_cikm_pna.jpg
+      - title: "Fake News in Sheep's Clothing: Robust Fake News Detection Against LLM-Empowered Style Attacks"
+        question: "What if a false story borrowed the voice of a trusted newspaper?"
+        contribution: "Style alone could fool detectors. We trained SheepDog to resist that attack by penalizing changes in its verdict across rewrites that preserved the claims."
+        authors: <b><u>Jiaying Wu</u></b>, Jiafeng Guo, Bryan Hooi
+        conference: <strong>KDD 2024</strong>
+        pdf: https://dl.acm.org/doi/pdf/10.1145/3637528.3671977
+        code: https://github.com/jiayingwu19/SheepDog
 
 
-  - title: "DECOR: Degree-Corrected Social Graph Refinement for Fake News Detection"
-    authors: <b><u>Jiaying Wu</u></b>, Bryan Hooi
-    conference_short: KDD
-    conference: <strong>KDD 2023</strong>
-    pdf: https://dl.acm.org/doi/pdf/10.1145/3580305.3599298
-    code: https://github.com/jiayingwu19/DECOR
-    image: ./assets/img/2023_kdd_decor.jpg
+  - name: Interact
+    description: How minds shape minds
+    papers:
+      - title: "The Deliberative Illusion: Diagnosing Factual Attrition and Stance Homogenization in Multi-Agent LLM Deliberation"
+        question: "What if we agree more and know less?"
+        contribution: "By tracing individual facts through each round of discussion, we found that AI agents could converge on a shared position while losing up to 72% of the facts central to the debate."
+        authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Minnan Luo<sup>†</sup>, Fanxiao Li, Ningnan Wang, Nancy F. Chen, Min-Yen Kan
+        conference_short: Preprint
+        conference: <strong>arXiv preprint 2026</strong>
+        pdf: https://arxiv.org/pdf/2606.03032
+        code: https://github.com/whr000001/DelibTrace
+        image: ./assets/img/2026_arxiv_delibtrace.jpg
 
+      - title: "FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems"
+        question: "How much power lies in deciding who listens to whom?"
+        contribution: "We showed that a single prompt could steer an AI team’s final decision by changing which agents passed a claim along and which had a chance to challenge it."
+        authors: Fanxiao Li<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Tingchao Fu, Natasha Jaques, Wei Zhou<sup>†</sup>, Min-Yen Kan
+        conference_short: NeurIPS
+        conference: <strong>NeurIPS 2026</strong>
+        pdf: https://openreview.net/pdf?id=nJmiz6WjNX
+        code: https://github.com/fanxiao15/FlowSteer
+        image: ./assets/img/2026_neurips_flowsteer.jpg
 
-  - title: "Probing Spurious Correlations in Popular Event-Based Rumor Detection Benchmarks"
-    authors: <b><u>Jiaying Wu</u></b>, Bryan Hooi
-    conference_short: ECML PKDD
-    conference: <strong>ECML-PKDD 2022</strong>
-    pdf: https://arxiv.org/pdf/2209.08799
-    code: https://github.com/jiayingwu19/PSA
-    image: ./assets/img/2022_ecmlpkdd_psa.jpg
+      - title: "Right Answers, Wrong States: Hidden Information Failures in Multi-Agent Collaboration"
+        question: "What mistakes survive a correct answer?"
+        contribution: "The ones the first question leaves untested. We showed that errors in an AI team’s shared knowledge can survive a correct decision and change what the team recommends next."
+        authors: Herun Wan<sup>^</sup>, <b><u>Jiaying Wu<sup>†</sup></u></b>, Minnan Luo<sup>†</sup>, Zihan Ma, Fanxiao Li, Nancy F. Chen, Min-Yen Kan
+        conference_short: ICLR
+        conference: <strong>ICLR 2027</strong>
+        pdf: https://arxiv.org/pdf/2610.01244
+        code: https://github.com/whr000001/OffQuery
+        image: ./assets/img/2026_arxiv_offquery.jpg
+
+  - name: Collaborate
+    description: Expanding what we can do together
+    papers:
+      - title: "Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation"
+        question: "When we call an answer helpful, what are we really rewarding?"
+        contribution: "Voters sometimes mistook fluency for accuracy. CrowdNotes+ reduced these errors by checking whether the cited evidence supported the claim before assessing helpfulness."
+        authors: <b><u>Jiaying Wu<sup>*</sup></u></b>, Zihang Fu<sup>*</sup>, Haonan Wang, Fanxiao Li, Jiafeng Guo, Preslav Nakov, Min-Yen Kan
+        conference_short: ACL
+        conference: <strong>ACL 2026</strong>
+        pdf: https://aclanthology.org/2026.acl-long.233.pdf
+        code: https://github.com/jiayingwu19/CrowdNotesPlus
+        notes: Oral
+        image: ./assets/img/2026_acl_crowdnotes.jpg
+
+      - title: "Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes"
+        question: "When we tell an AI “good job,” how does it know what to repeat?"
+        contribution: "EvoNote traces feedback on a final answer back to individual decisions and records when to reuse each strategy. This worked better than retrieving entire past attempts."
+        authors: Zihang Fu<sup>^</sup>, Fanxiao Li, Jianyang Gu, Haonan Wang, Preslav Nakov, Bryan Hooi, Min-Yen Kan, <b><u>Jiaying Wu<sup>†</sup></u></b>
+        conference_short: EMNLP Findings
+        conference: <strong>EMNLP 2026 Findings</strong>
+        pdf: https://aclanthology.org/2026.findings-emnlp.142.pdf
+        code: https://github.com/Maekami/EvoNote
+        image: ./assets/img/2026_emnlp_evonote.jpg
+
+      - title: "XtraGPT: Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration"
+        question: "When I ask AI to change my words, what should it leave alone?"
+        contribution: "The argument those words serve. We trained XtraGPT to follow an author’s instructions for a paragraph while keeping the revision consistent with the paper as a whole."
+        authors: Nuo Chen, Andre Lin HuiKai, <b><u>Jiaying Wu</u></b>, Junyi Hou, Zining Zhang, Qian Wang, Xidong Wang, Bingsheng He
+        conference: <strong>ACL 2026</strong>
+        pdf: https://aclanthology.org/2026.acl-long.47.pdf
+        code: https://github.com/Xtra-Computing/XtraGPT
+
+      - title: "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research"
+        question: "What if the paper is convincing but the experiment never ran?"
+        contribution: "We built MLR-Bench to evaluate research from idea to paper. Checking experimental claims against code revealed that agents could write coherent papers around fabricated results."
+        authors: Hui Chen, Miao Xiong, Yujie Lu, Wei Han, Ailin Deng, Yufei He, <b><u>Jiaying Wu</u></b>, Yibo Li, Yue Liu, Bryan Hooi
+        conference: <strong>NeurIPS 2025 (Datasets and Benchmarks)</strong>
+        pdf: https://openreview.net/pdf/1beff76c4772feee103f7de8f6fea17cf4accc51.pdf
+        code: https://github.com/chchenhui/mlrbench
+
+      - title: "When Does AI Augment Work? A Workflow-Level Framework for Human-Agent Collaboration"
+        question: "If AI does the work we learn from, how will we learn to supervise it?"
+        contribution: "Our framework treats learning as a condition for lasting human oversight. A workflow must give people practice making the judgments they will later supervise."
+        authors: <b><u>Jiaying Wu<sup>*</sup></u></b>, Caleb Ziems<sup>*</sup>, ..., Min-Yen Kan, Diyi Yang
+        conference: <strong>CIVIC-AI Whitepaper 2026</strong>
+        pdf: https://arxiv.org/pdf/2609.12482

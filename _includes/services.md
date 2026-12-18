@@ -5,13 +5,11 @@
 <ul style="margin:0 0 5px;">
   <li>Organizer, <a href="https://civic-ai-collaboration.github.io/2026/" target="_blank" rel="noopener noreferrer">
       CIVIC-AI 2026: Workshop on Collaborative Intelligence and the Future of Work
-    </a><a href="https://arxiv.org/pdf/2609.12482" target="_blank" rel="noopener noreferrer">
-      [Workshop Whitepaper]
     </a></li>
   <li>Organizer, <a href="https://workshop-llm-reasoning-planning.github.io/" target="_blank" rel="noopener noreferrer">
       ICLR 2025 Workshop on Reasoning and Planning for LLMs
     </a></li>
-  <li>General Chair, <a href="https://www.comp.nus.edu.sg/~kanmy/wing/event/ssnlp24/" target="_blank" rel="noopener noreferrer">
+  <li>General Chair, <a href="https://wing.comp.nus.edu.sg/post/24-11-06-ssnlp24/" target="_blank" rel="noopener noreferrer">
       2024 Singapore Symposium on Natural Language Processing
     </a></li>
 </ul>

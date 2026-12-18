@@ -233,7 +233,7 @@ a:hover small {
 }
 
 .wrapper {
-  width:960px;
+  width:clamp(960px, calc(100% - 40px), 1050px);
   margin:0 auto;
 }
 
@@ -353,7 +353,7 @@ header ul a strong {
 }
 
 section {
-  width:650px;
+  width:calc(100% - 310px);
   float:right;
   padding-top:4.0em;
   padding-bottom:50px;
