@@ -10,10 +10,10 @@ I conduct postdoctoral research at the [MIT Media Lab](https://www.media.mit.edu
 
 My research focuses on **socially intelligent AI**, with a particular interest in how context and interaction shape reasoning, learning, and behavior. This agenda builds on my earlier work on trustworthy information ecosystems, where I studied how hidden intent, social context, and uncertain evidence affect reliable understanding and decision-making.
 
-I pursue three connected research directions:
-- **Understand: Modeling latent states under uncertainty.** How AI can infer intentions, beliefs, and contextual meaning from incomplete observations and calibrate its confidence.
-- **Interact: Uncovering the dynamics of social influence.** How interaction structures and information exchange shape what humans and AI agents know, believe, and decide together.
-- **Collaborate: Expanding individual and collective capabilities.** How we can design AI systems that augment human judgment, support learning, and improve how individuals and teams work.
+Three interconnected goals guide my research.
+- **Understand: Modeling latent states and relations under uncertainty.** Use multimodal evidence to infer human intent, interpret implicit meaning, and reason about unfolding events.
+- **Interact: Uncovering the dynamics of social influence.** Characterize how humans and AI agents allocate attention, update their beliefs, and decide together across interaction structures.
+- **Collaborate: Expanding individual and collective capabilities.** Design AI systems that augment human judgment, support learning, and improve how individuals and teams work.
 
 I envision a future where AI expands our individual and collective capacity to reason, learn, and discover.
 
@@ -63,7 +63,6 @@ Interested in collaborating? Feel free to reach out by email! :)
 
 
 ## Between Code and Meaning
-At [Beijing Foreign Studies University](https://en.bfsu.edu.cn/), I spent my undergraduate years (2016–2020) moving between code and language, earning a B.Eng. in Computer Science as my primary degree and a double degree (B.A.) in English. Along the way, I became a [CATTI-certified](https://www.catticenter.com/wzjs/452) English–Chinese translator and interpreter, and contributed to the Chinese translations of four books and one book series.
+At [Beijing Foreign Studies University](https://en.bfsu.edu.cn/), I spent my undergraduate years (2016–2020) moving between code and language, earning a B.Eng. in Computer Science and a double degree (B.A.) in English. Along the way, I became a [CATTI-certified](https://www.catticenter.com/wzjs/452) English–Chinese translator and interpreter, and contributed to the Chinese translations of four books and one book series.
 
-Translation taught me that **getting every word right is not always the same as getting the meaning right**. What people say, what they intend, and what others understand can be three very different things. This continues to shape my research on how intelligence understands and responds to the world around it. Ultimately, I hope to build AI that deepens our understanding of one another and expands what we can reason about, create, and discover together.
-
+Translation taught me that **you can get every word right and still miss the meaning**. I had to consider what someone said, what they meant, and what someone else might hear in the words I chose. In a way, I’m still moving between code and meaning. I hope to build AI that helps us think for *ourselves*, understand *one another* more deeply, and discover *together* what none of us could have imagined alone.
